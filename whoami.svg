@@ -1,24 +1,51 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="750" height="136" viewBox="0 0 750 136" role="img" aria-labelledby="title description">
   <title id="title">Hari Bhajan’s terminal</title>
-  <desc id="description">Hari Bhajan is a cybersecurity student at GLA University. His current focus is Wazuh SIEM, endpoint monitoring, digital forensics, and Java DSA.</desc>
+  <desc id="description">Hari Bhajan studies cybersecurity at GLA University. His current focus is Wazuh SIEM, endpoint monitoring, digital forensics, and Java DSA.</desc>
   <style>
-    .line { animation: reveal 1ms step-end both; }
-    .second { animation-delay: 100ms; }
-    .third { animation-delay: 200ms; }
-    .fourth { animation-delay: 300ms; }
-    @keyframes reveal {
-      from { opacity: 0; }
-      to { opacity: 1; }
+    .typing-clip { transform-origin: 0 0; }
+    .clip-1 { animation: type-1 10s linear infinite; }
+    @keyframes type-1 {
+      0% { transform: scaleX(0); animation-timing-function: steps(18, end); }
+      25%, 100% { transform: scaleX(1); }
+    }
+    .clip-2 { animation: type-2 10s linear infinite; }
+    @keyframes type-2 {
+      0%, 25% { transform: scaleX(0); animation-timing-function: steps(57, end); }
+      50%, 100% { transform: scaleX(1); }
+    }
+    .clip-3 { animation: type-3 10s linear infinite; }
+    @keyframes type-3 {
+      0%, 50% { transform: scaleX(0); animation-timing-function: steps(33, end); }
+      75%, 100% { transform: scaleX(1); }
+    }
+    .clip-4 { animation: type-4 10s linear infinite; }
+    @keyframes type-4 {
+      0%, 75% { transform: scaleX(0); animation-timing-function: steps(63, end); }
+      100% { transform: scaleX(1); }
     }
     @media (prefers-reduced-motion: reduce) {
-      .line { animation: none; }
+      .typing-clip { animation: none; }
     }
   </style>
+  <defs>
+    <clipPath id="line-1">
+      <rect class="typing-clip clip-1" x="0" y="11" width="184.6" height="24"/>
+    </clipPath>
+    <clipPath id="line-2">
+      <rect class="typing-clip clip-2" x="0" y="38" width="582.4" height="24"/>
+    </clipPath>
+    <clipPath id="line-3">
+      <rect class="typing-clip clip-3" x="0" y="65" width="337.6" height="24"/>
+    </clipPath>
+    <clipPath id="line-4">
+      <rect class="typing-clip clip-4" x="0" y="92" width="643.6" height="24"/>
+    </clipPath>
+  </defs>
   <rect x=".5" y=".5" width="749" height="135" rx="10" fill="#0b1624" stroke="#294451"/>
-  <g font-family="Consolas, Liberation Mono, monospace" font-size="17">
-    <text class="line" x="17" y="30" fill="#66f28d">hari@lab:~$ whoami</text>
-    <text class="line second" x="17" y="57" fill="#c7efcf">Hari Bhajan | B.Tech CSE (Cybersecurity) | GLA University</text>
-    <text class="line third" x="17" y="84" fill="#66f28d">hari@lab:~$ cat current-focus.txt</text>
-    <text class="line fourth" x="17" y="111" fill="#c7efcf">Wazuh SIEM | Endpoint Monitoring | Digital Forensics | Java DSA</text>
+  <g transform="translate(17 0)" font-family="Consolas, Liberation Mono, monospace" font-size="17">
+    <text x="0" y="30" fill="#66f28d" clip-path="url(#line-1)" textLength="183.6" lengthAdjust="spacingAndGlyphs">hari@lab:~$ whoami</text>
+    <text x="0" y="57" fill="#c7efcf" clip-path="url(#line-2)" textLength="581.4" lengthAdjust="spacingAndGlyphs">Hari Bhajan | B.Tech CSE (Cybersecurity) | GLA University</text>
+    <text x="0" y="84" fill="#66f28d" clip-path="url(#line-3)" textLength="336.6" lengthAdjust="spacingAndGlyphs">hari@lab:~$ cat current-focus.txt</text>
+    <text x="0" y="111" fill="#c7efcf" clip-path="url(#line-4)" textLength="642.6" lengthAdjust="spacingAndGlyphs">Wazuh SIEM | Endpoint Monitoring | Digital Forensics | Java DSA</text>
   </g>
 </svg>
