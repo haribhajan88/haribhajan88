@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="750" height="136" viewBox="0 0 750 136" role="img" aria-labelledby="title description">
+  <title id="title">Hari Bhajan’s terminal</title>
+  <desc id="description">Hari Bhajan is a cybersecurity student at GLA University. His current focus is Wazuh SIEM, endpoint monitoring, digital forensics, and Java DSA.</desc>
+  <style>
+    .line { animation: reveal 1ms step-end both; }
+    .second { animation-delay: 100ms; }
+    .third { animation-delay: 200ms; }
+    .fourth { animation-delay: 300ms; }
+    @keyframes reveal {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .line { animation: none; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="749" height="135" rx="10" fill="#0b1624" stroke="#294451"/>
+  <g font-family="Consolas, Liberation Mono, monospace" font-size="17">
+    <text class="line" x="17" y="30" fill="#66f28d">hari@lab:~$ whoami</text>
+    <text class="line second" x="17" y="57" fill="#c7efcf">Hari Bhajan | B.Tech CSE (Cybersecurity) | GLA University</text>
+    <text class="line third" x="17" y="84" fill="#66f28d">hari@lab:~$ cat current-focus.txt</text>
+    <text class="line fourth" x="17" y="111" fill="#c7efcf">Wazuh SIEM | Endpoint Monitoring | Digital Forensics | Java DSA</text>
+  </g>
+</svg>
