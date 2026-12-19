@@ -3,6 +3,10 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=21&amp;duration=2750&amp;pause=950&amp;color=43C6BB&amp;center=true&amp;vCenter=true&amp;repeat=true&amp;width=740&amp;height=48&amp;lines=%3E+Wazuh+SIEM+and+alert+triage%3B%3E+Windows+endpoint+monitoring%3B%3E+Digital+forensics+and+Java+DSA%3B%3E+Open+to+SOC+internships" width="740" alt="Animated focus areas: Wazuh SIEM, Windows endpoint monitoring, digital forensics, Java DSA, and SOC internships" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/hari-bhajan81/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="Connect with Hari on LinkedIn" /></a>
   <a href="https://github.com/haribhajan88?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-253449?style=for-the-badge&amp;logo=github" alt="Browse my repositories" /></a>
 </p>
@@ -34,5 +38,11 @@ Wazuh SIEM · Alert triage · Windows endpoint monitoring · Java DSA
 | **Wazuh SIEM Lab** | Set up Wazuh and used its dashboard to monitor a test endpoint. |
 | [**Java DSA Practice**](https://github.com/haribhajan88/BridgeLabz-Training-2Y-DSA) | BridgeLabz training exercises in data structures and algorithms. |
 | [**Full Stack Assignments**](https://github.com/haribhajan88/fullstacks-assignments-organized) | Coursework organized by topic and assignment. |
+
+## GitHub activity
+
+<p align="center">
+  <a href="https://github.com/haribhajan88#js-contribution-activity"><img src="https://streak-stats.demolab.com?user=haribhajan88&amp;theme=tokyonight&amp;hide_border=true" width="495" alt="Hari Bhajan’s GitHub contribution streak" /></a>
+</p>
 
 [GitHub contribution activity](https://github.com/haribhajan88#js-contribution-activity)
