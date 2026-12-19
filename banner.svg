@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="248" viewBox="0 0 920 248" role="img" aria-labelledby="title desc">
+  <title id="title">Hari Bhajan</title>
+  <desc id="desc">Cybersecurity student at GLA University. Security operations, endpoint monitoring, and digital forensics.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#091526"/><stop offset="1" stop-color="#102d3b"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 H 0 V 24" fill="none" stroke="#69dce2" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <rect width="920" height="248" rx="19" fill="url(#background)"/>
+  <rect x="1" y="1" width="918" height="246" rx="18" fill="url(#grid)" stroke="#42717b" stroke-opacity=".65"/>
+  <path d="M 0 212 H 275" stroke="#49d8cd" stroke-width="3"/>
+  <g transform="translate(55 48)" font-family="system-ui, Segoe UI, sans-serif">
+    <text y="0" fill="#74e8dc" font-size="15" font-weight="700" letter-spacing="3">CYBERSECURITY AT GLA UNIVERSITY</text>
+    <text y="74" fill="#f4faff" font-size="67" font-weight="750">Hari Bhajan</text>
+    <text y="121" fill="#cadce8" font-size="20">Security Operations · Endpoint Monitoring · Digital Forensics</text>
+  </g>
+  <g transform="translate(758 117)" fill="none" stroke="#74e8dc">
+    <circle r="77" opacity=".18"/><circle r="55" opacity=".3"/><circle r="32" opacity=".35"/>
+    <path d="M -90 0 H 90 M 0 -90 V 90" opacity=".24"/>
+    <path d="M 0 0 L 63 -47 A 79 79 0 0 1 78 15 Z" fill="#74e8dc" opacity=".14"/>
+    <path d="M -90 31 H -62 L -48 9 L -31 51 L -10 -23 L 7 21 L 23 3 H 90" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="58" cy="-38" r="4" fill="#74e8dc"/>
+  </g>
+</svg>
