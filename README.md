@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="920" alt="Hari Bhajan — Cybersecurity at GLA University" />
+  <img src="https://raw.githubusercontent.com/haribhajan88/haribhajan88/6f003de23106695f72c85312d59937b1764509ff/banner.svg" width="920" alt="Hari Bhajan — Cybersecurity at GLA University" />
 </p>
 
 <p align="center">
