@@ -30,7 +30,7 @@ Wazuh SIEM · Alert triage · Windows endpoint monitoring · Java DSA
 
 | Project | What I worked on |
 | --- | --- |
-| **AI-Based Endpoint Firewall** | Academic project focused on monitoring Windows process, file, and network activity. |
+| [**AI-Based Endpoint Firewall**](https://github.com/Ankush-123-gith-ub/AI-Driven-Behavioral-Firewall-for-End-User-Systems) | Academic team project focused on monitoring Windows process, file, and network activity. |
 | **Wazuh SIEM Lab** | Set up Wazuh and used its dashboard to monitor a test endpoint. |
 | [**Java DSA Practice**](https://github.com/haribhajan88/BridgeLabz-Training-2Y-DSA) | BridgeLabz training exercises in data structures and algorithms. |
 | [**Full Stack Assignments**](https://github.com/haribhajan88/fullstacks-assignments-organized) | Coursework organized by topic and assignment. |
