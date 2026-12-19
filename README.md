@@ -18,7 +18,7 @@ I’m a third-year B.Tech CSE student specializing in Cybersecurity at GLA Unive
 ### `whoami`
 
 <p align="center">
-  <img src="./whoami.svg" width="750" alt="Animated terminal. whoami: Hari Bhajan, B.Tech CSE Cybersecurity at GLA University. Current focus: Wazuh SIEM, endpoint monitoring, digital forensics, and Java DSA." />
+  <img src="https://raw.githubusercontent.com/haribhajan88/haribhajan88/035e6866fd90eea0e852986f3e091845c904cece/whoami.svg" width="750" alt="Animated terminal. whoami: Hari Bhajan, B.Tech CSE Cybersecurity at GLA University. Current focus: Wazuh SIEM, endpoint monitoring, digital forensics, and Java DSA." />
 </p>
 
 ## Tools and skills
